@@ -1,5 +1,16 @@
 # JobConnect Cambodia
 
+## Guest browsing and job sharing
+
+Choose **Browse as guest** on the sign-in screen to search jobs and view their
+details. Applying requires a job seeker account. From a job's detail screen,
+use the share menu to open the device's sharing options or copy its link.
+
+The Laravel server supplies the public job link. For links to work for other
+people and social apps, set the backend's `APP_URL` to its publicly reachable
+HTTPS origin and clear cached configuration (`php artisan config:clear`). A
+localhost or emulator address only works on the corresponding local machine.
+
 ## Android debug build on this PC
 
 Run `Build Android debug.cmd` in this folder. It uses the Java 21 JDK installed

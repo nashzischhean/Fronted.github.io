@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+
+class SavedTalent extends Model
+{
+    // The migration uses this plural name; "talent" is uncountable to Laravel's inflector.
+    protected $table = 'saved_talents';
+
+    protected $fillable = [
+        'employer_id',
+        'candidate_id',
+    ];
+
+    public function employer(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'employer_id');
+    }
+
+    public function candidate(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'candidate_id');
+    }
+}
